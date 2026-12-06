@@ -20,6 +20,13 @@ A single-page, offline-capable web app of the Ethiopian Orthodox liturgy: the He
 3. After a minute the app is live at `https://<your-user>.github.io/<repository>/`.
 4. On a phone, open that address and choose **Add to Home Screen** to install it.
 
+## Installing on a phone (if the install option or icon does not appear)
+- Open the **GitHub Pages address** (`https://<your-user>.github.io/<repository>/`) in **Chrome** (Android) or **Safari** (iPhone). Installing does not work from the file itself, from `raw.githubusercontent.com`, or from a claude.ai link.
+- Android Chrome: tap the **⤓ Install** button in the app, or menu ⋮ → *Install app* / *Add to Home screen*.
+- iPhone Safari: Share → *Add to Home Screen*.
+- All files must be in the repository, with these folders next to `index.html`: `icons/` and `assets/`, plus `manifest.webmanifest` and `sw.js`.
+- If you replaced an older version, close the app, open the address again and refresh once (or clear the site data) so the new icon and name load.
+
 ## Run locally
 Open `index.html` in a browser. For install/offline testing use a local server, for example `python3 -m http.server`.
 
