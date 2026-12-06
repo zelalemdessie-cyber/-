@@ -1,0 +1,15 @@
+{
+  "name": "ቅዳሴ קידאסה",
+  "short_name": "ቅዳሴ",
+  "description": "Ethiopian liturgy: Hebrew text with Ge’ez transliteration",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#168878",
+  "theme_color": "#168878",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
