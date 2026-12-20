@@ -12,6 +12,11 @@ Ge'ez, Amharic, Hebrew and Ge'ez-in-Hebrew-letters text for the Ethiopian liturg
 
 The app then opens from the home screen like a normal app and works without internet after the first visit.
 
+## If it only offers “Add shortcut” and not “Install”
+1. Open `https://<your-user>.github.io/<repository>/check.html` on the phone, wait 5 seconds, and read the ✅ / ❌ lines (send a screenshot to get help).
+2. Use **Chrome** itself (not the browser inside WhatsApp, Facebook, Telegram or Instagram). In Chrome tap menu ⋮ → **Install app**. If you only see “Add to Home screen”, tap it and choose **Install** in the small window (not “Create shortcut”).
+3. Guaranteed alternative: make a real Android app file (APK) at https://www.pwabuilder.com — paste your address, press Start → Package for stores → Android → Generate, download, and open the .apk on the phone (allow “install unknown apps” when asked).
+
 ## Updating later
 Replace `index.html` in the repository with the new one. On the phone, close and reopen the app (or refresh once) to load the update.
 
